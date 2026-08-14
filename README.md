@@ -27,8 +27,9 @@ Over the Summer I did a lot of things, I went on a big trip to Europe, and I wen
 ![An image of an italian flag in Italy because I'm Italian](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTENXwb-pVe57R5UM_nGEeEsmTnEOI_PoQnwtDlyO3KGy8T8GmzEmvRY1LV&s=10)
 ![An image of pizza because its my favorite food](https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 ![An image of the first book in the empryean series which is one of my favorites](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIhkCAq1mpDd4UOJCH196Yj4cjLfusk9Bs1VNgH_8j7A&s)
-![An image of a pool because I have a pool in my backyard](https://leisurepoolsusa.com/wp-content/uploads/2022/05/best-type-of-swimming-pool-for-my-home.webp)
 ![An image of a jolly rancher's bag because they are one of my favorite candies](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiPTymnDCUM9gfrlVFyWViMisHpksozdYBZzPRtk5KHw&s=10)
+![An image of a pool because I have a pool in my backyard](https://leisurepoolsusa.com/wp-content/uploads/2022/05/best-type-of-swimming-pool-for-my-home.webp)
+
 
 
 
