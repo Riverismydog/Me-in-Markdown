@@ -13,9 +13,7 @@ Over the Summer I did a lot of things, I went on a big trip to Europe, and I wen
 I also spent time with my friends over the summer, I went to some of their birthday parties and hanged out a lot with them. Another cool thing about me is that I enjoy doing **ceramics**. I have made many pots, art pieces, and function bowls. A elective class that I took in seventh grade got me into it and I liked it so much that I took some after-school classes. The class was about just doing it with your hands and the class that I took did the clay with a pottery wheel which I didn't really like. During the school year I volunteer for young soccer games as a referee. I referee multiple games per day and I just have to call when the ball is out and make sure the kids don't hurt themselves.
 
 
-
-
-
+[My Spotify Playlist](https://open.spotify.com/playlist/28qgS32vVarIaEsw8PYSUj?si=sLCl8BBeTlG7BIyGMWk-dA&utm_source=copy-link&pt=9c2f144926455e200a592f8c5d03a778&pi=u-ObYNXCMbR4C5)
 
 
 
